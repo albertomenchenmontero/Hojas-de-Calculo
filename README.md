@@ -1,7 +1,6 @@
 
 # 📊 Proyecto de Hojas de Cálculo – Cuadro de Mando
-
-Este proyecto corresponde a la asignatura de **Hojas de Cálculo Nivel Avanzado**.  
+ 
 El objetivo fue diseñar e implementar un **cuadro de mando interactivo en Excel** sobre datos relacionados con spotify, integrando datos, visualizaciones dinámicas y automatización mediante macros.
 
 ---
